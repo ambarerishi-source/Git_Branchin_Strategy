@@ -1,1 +1,2 @@
-my first app file
+
+my first app file issue solved
